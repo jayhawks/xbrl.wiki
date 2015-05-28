@@ -1,0 +1,1 @@
+* [XBRL Taxonomies](http://www.altova.com/xbrl-taxonomies-installer.html)
